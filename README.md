@@ -1,0 +1,3 @@
+# CLIDoku
+
+Sudoku in terminal.
